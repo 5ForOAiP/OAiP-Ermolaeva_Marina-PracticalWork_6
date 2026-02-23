@@ -1,0 +1,14 @@
+C:\Users\ermol\source\repos\OAiP6\OAiP6\bin\Debug\net8.0\OAiP6..exe
+C:\Users\ermol\source\repos\OAiP6\OAiP6\bin\Debug\net8.0\OAiP6..deps.json
+C:\Users\ermol\source\repos\OAiP6\OAiP6\bin\Debug\net8.0\OAiP6..runtimeconfig.json
+C:\Users\ermol\source\repos\OAiP6\OAiP6\bin\Debug\net8.0\OAiP6..dll
+C:\Users\ermol\source\repos\OAiP6\OAiP6\bin\Debug\net8.0\OAiP6..pdb
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\OAiP6..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\OAiP6..AssemblyInfoInputs.cache
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\OAiP6..AssemblyInfo.cs
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\OAiP6..csproj.CoreCompileInputs.cache
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\OAiP6..dll
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\refint\OAiP6..dll
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\OAiP6..pdb
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\OAiP6..genruntimeconfig.cache
+C:\Users\ermol\source\repos\OAiP6\OAiP6\obj\Debug\net8.0\ref\OAiP6..dll
